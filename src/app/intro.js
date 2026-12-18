@@ -20,6 +20,6 @@ export default function Intro(){
     observer.observe(section);
     return()=>observer.disconnect();
   },[]);
-  return show?<div className="intro" aria-label="Avera opening animation"><div className="intro-brand" aria-hidden="true"><Image src="/avera-logo.png" alt="" width={1391} height={345} priority/></div><div className="intro-rule" aria-hidden="true"/><button className="intro-skip" onClick={()=>setShow(false)}>Skip intro <span aria-hidden="true">↗</span></button></div>:null;
+  return show?<div className="intro" aria-label="Avera opening animation"><div className="intro-brand" aria-hidden="true"><Image src="/avera-logo.png" alt="" width={1391} height={345} priority/></div><div className="intro-rule" aria-hidden="true"/><button className="intro-skip" onClick={()=>setShow(false)}>Skip intro</button></div>:null;
 }
 

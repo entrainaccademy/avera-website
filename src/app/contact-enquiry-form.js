@@ -46,8 +46,8 @@ export default function ContactEnquiryForm() {
     <div className="franchise-form-row"><label>Do you have a property?<select name="propertyStatus" required defaultValue=""><option value="" disabled>Select an option</option><option>Yes, I own one</option><option>Yes, I have a lease</option><option>I have a site in mind</option><option>Not yet</option></select></label><label>Approximate space, if known<input name="space" placeholder="e.g. 1,200 sq ft"/></label></div>
     <label>Tell us about the building and location<textarea name="propertyDetails" rows="3" placeholder="Access, frontage, nearby activity, or anything else useful" required/></label>
     <label>Your business experience and plans<textarea name="experience" rows="3" placeholder="A brief introduction and what you hope to build"/></label>
-    <button type="submit">Open in Gmail <span aria-hidden="true">↗</span></button>
+    <button type="submit">Open in Gmail</button>
     <p className="franchise-form-note">This opens a Gmail draft addressed to Avera. Review it before sending.</p>
-    {draft && <div className="franchise-form-fallback" role="status"><p>If Gmail didn’t open, use the link below or copy the enquiry.</p><a href={composeUrl} target="_blank" rel="noopener noreferrer">Open Gmail draft ↗</a><button type="button" onClick={copyEnquiry}>{copied ? "Copied" : "Copy enquiry"}</button></div>}
+    {draft && <div className="franchise-form-fallback" role="status"><p>If Gmail didn’t open, use the link below or copy the enquiry.</p><a href={composeUrl} target="_blank" rel="noopener noreferrer">Open Gmail draft</a><button type="button" onClick={copyEnquiry}>{copied ? "Copied" : "Copy enquiry"}</button></div>}
   </form>;
 }

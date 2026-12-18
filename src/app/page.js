@@ -7,15 +7,14 @@ export const metadata = {
   title: { absolute: "Avera Foods | Food Brand Development & Franchise Partnerships" },
   description: "Avera Foods develops food and beverage brands through brand direction, outlet operations and franchise partnerships. Explore our brands and business opportunities.",
 };
-const Arrow=()=> <span aria-hidden="true">↗</span>;
 export default function Home(){return <><Intro/><main id="main">
-  <section className="hero"><Image className="hero-video" src="/images/avera-corporate-hero.png" alt="Conceptual architecture representing vision and growth" fill priority sizes="100vw"/><div className="hero-shade"/><div className="hero-content"><h1><span>Building brands.</span><em>Creating experiences.</em></h1><p>Avera develops food brands, expands outlet networks and creates opportunities through franchise partnerships.</p><div className="hero-actions"><Link className="button light" href="/our-brands/the-laban-wala">Explore our brands <Arrow/></Link><Link className="button ghost" href="/contact">Partner with us <Arrow/></Link></div></div></section>
+  <section className="hero"><Image className="hero-video" src="/images/avera-corporate-hero.png" alt="Conceptual architecture representing vision and growth" fill priority sizes="100vw"/><div className="hero-shade"/><div className="hero-content"><h1><span>Building brands.</span><em>Creating experiences.</em></h1><p>Avera develops food brands, expands outlet networks and creates opportunities through franchise partnerships.</p><div className="hero-actions"><Link className="button light" href="/our-brands/the-laban-wala">Explore our brands</Link><Link className="button ghost" href="/contact">Partner with us</Link></div></div></section>
   <section className="statement statement-editorial wrap reveal" aria-labelledby="who-we-are-title">
     <div className="statement-copy">
       <h2 id="who-we-are-title">Avera<br/><em>Foods.</em></h2>
       <p className="statement-lead">Avera Foods is a food chain company developing and managing food and beverage brands through a multi-outlet model.</p>
       <p className="statement-detail">Our vision is a growing network of distinctive brands that connects with customers and creates opportunities for entrepreneurs. Brand direction, outlet operations and franchise partnerships bring that vision together.</p>
-      <Link className="text-link" href="/about">Discover Avera <Arrow/></Link>
+      <Link className="text-link" href="/about">Discover Avera</Link>
     </div>
     <figure className="statement-visual">
       <Image src="/images/avera-brand-development.png" alt="Conceptual food brand development session with packaging and dessert" fill quality={88} sizes="(max-width: 900px) 88vw, 42vw"/>
@@ -28,7 +27,7 @@ export default function Home(){return <><Intro/><main id="main">
       <figure className="portfolio-main-image"><Image src="/images/story-sharing-cream.png" alt="The Laban Wala branded dessert box being served with chocolate sauce" fill sizes="(max-width: 700px) 88vw, 78vw"/></figure>
       <div className="portfolio-copy">
         <p>Inspired by the flavours and textures of Egyptian desserts, The Laban Wala is Avera Foods&apos; first brand.</p>
-        <Link className="button dark" href="/our-brands/the-laban-wala">Explore the brand <Arrow/></Link>
+        <Link className="button dark" href="/our-brands/the-laban-wala">Explore the brand</Link>
       </div>
     </div>
   </section>
@@ -50,7 +49,7 @@ export default function Home(){return <><Intro/><main id="main">
       </div>
     </div>
   </section>
-  <section className="partnership wrap"><div><h2>Let's grow<br/><em>together.</em></h2></div><div><p>Turn your entrepreneurial ambition into a business opportunity. Explore a franchise partnership with Avera’s first food brand.</p><Link className="button dark" href="/franchise">Explore franchise <Arrow/></Link></div></section>
-  <section className="closing"><video autoPlay muted loop playsInline preload="none"><source src="/video/avera-original-colour-reveal.mp4" type="video/mp4"/></video><div><h2>Interested in<br/><em>working with Avera?</em></h2><Link className="text-link on-dark" href="/contact">Get in touch <Arrow/></Link></div></section>
+  <section className="partnership wrap"><div><h2>Let's grow<br/><em>together.</em></h2></div><div><p>Turn your entrepreneurial ambition into a business opportunity. Explore a franchise partnership with Avera’s first food brand.</p><Link className="button dark" href="/franchise">Explore franchise</Link></div></section>
+  <section className="closing"><video autoPlay muted loop playsInline preload="none"><source src="/video/avera-original-colour-reveal.mp4" type="video/mp4"/></video><div><h2>Interested in<br/><em>working with Avera?</em></h2><Link className="text-link on-dark" href="/contact">Get in touch</Link></div></section>
   </main></>}
 

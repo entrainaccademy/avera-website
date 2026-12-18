@@ -31,8 +31,8 @@ export default function GeneralContactForm() {
     <div className="general-contact-form-row"><label>Your name<input name="name" autoComplete="name" required/></label><label>Email address<input name="email" type="email" autoComplete="email" required/></label></div>
     <label>What’s this about?<input name="subject" required placeholder="A quick subject"/></label>
     <label>Your message<textarea name="message" rows="5" required placeholder="Tell us a little about your enquiry"/></label>
-    <button type="submit">Open in Gmail <span aria-hidden="true">↗</span></button>
+    <button type="submit">Open in Gmail</button>
     <p className="general-contact-form-note">Review your Gmail draft before sending.</p>
-    {draft && <div className="general-contact-form-fallback" role="status"><p>If Gmail didn’t open, use the link or copy your message.</p><a href={composeUrl} target="_blank" rel="noopener noreferrer">Open Gmail draft ↗</a><button type="button" onClick={copyDraft}>{copied ? "Copied" : "Copy message"}</button></div>}
+    {draft && <div className="general-contact-form-fallback" role="status"><p>If Gmail didn’t open, use the link or copy your message.</p><a href={composeUrl} target="_blank" rel="noopener noreferrer">Open Gmail draft</a><button type="button" onClick={copyDraft}>{copied ? "Copied" : "Copy message"}</button></div>}
   </form>;
 }

@@ -23,7 +23,6 @@ export default function CapabilityAccordion() {
           <span className="pillar-number">{pillar.number}</span>
           <span className="pillar-label">{pillar.title}</span>
           <span className="pillar-detail">{pillar.description}</span>
-          <span className="pillar-arrow" aria-hidden="true">↗</span>
         </button>
       </article>)}
     </div>

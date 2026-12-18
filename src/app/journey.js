@@ -3,9 +3,9 @@
 import { useEffect, useRef } from "react";
 
 const cards = [
-  { title: "Going Zero to One", description: "Have an idea for a food venture? Let's shape the concept and its first steps together.", symbol: "↗" },
-  { title: "Scaling from One to N", description: "Ready to bring a proven brand to more people and more places? Let's talk growth.", symbol: "◌" },
-  { title: "Need Quick Solutions", description: "Looking for the right franchise or business partner? Start a conversation with Avera.", symbol: "✳" },
+  { title: "Going Zero to One", description: "Have an idea for a food venture? Let's shape the concept and its first steps together." },
+  { title: "Scaling from One to N", description: "Ready to bring a proven brand to more people and more places? Let's talk growth." },
+  { title: "Need Quick Solutions", description: "Looking for the right franchise or business partner? Start a conversation with Avera." },
 ];
 
 const clamp = (value) => Math.min(1, Math.max(0, value));
@@ -70,7 +70,7 @@ export default function Journey() {
         <div className="journey-cards">
           {cards.map((card) => (
             <article className="journey-card" key={card.title}>
-              <div className="journey-card-top" aria-hidden="true">{card.symbol}</div>
+              <div className="journey-card-top" aria-hidden="true" />
               <h3>{card.title}</h3>
               <p>{card.description}</p>
             </article>

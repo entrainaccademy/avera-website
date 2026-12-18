@@ -18,7 +18,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The site uses Manrope and DM Sans for its typography.
 
 ## Learn More
 
@@ -34,3 +34,9 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Avera production settings
+
+Set `NEXT_PUBLIC_SITE_URL` to the public site origin, including `https://`. The sitemap, About page canonical URL, and social sharing metadata use it. On Vercel, `VERCEL_PROJECT_PRODUCTION_URL` is used when the explicit URL is absent.
+
+Before publishing company details, confirm the founding date, location, team or founder names, current outlet details, and official enquiry channel with Avera. The About page currently uses only details already present in the project.

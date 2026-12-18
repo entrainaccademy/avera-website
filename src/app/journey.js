@@ -28,21 +28,43 @@ export default function Journey() {
       const rect = section.getBoundingClientRect();
       const progress = clamp(-rect.top / Math.max(1, rect.height - window.innerHeight));
       const split = range(progress, 0.12, 0.28);
-      const fan = range(progress, 0.32, 0.56);
       const reveal = range(progress, 0.42, 0.6);
-      const sliceWidth = artwork.getBoundingClientRect().width / 3;
 
       artwork.style.opacity = String(1 - reveal);
       slices.forEach((slice, index) => {
         slice.style.transform = `translateX(${(index - 1) * split * 17}px)`;
       });
-      cardElements.forEach((card, index) => {
-        const x = (index - 1) * (sliceWidth + 17) * (1 - fan) + (index - 1) * Math.min(360, window.innerWidth * 0.3) * fan;
-        const y = fan * 8;
-        const rotation = (index - 1) * 5 * fan;
-        card.style.transform = `translate3d(calc(-50% + ${x}px), ${y}px, 0) rotate(${rotation}deg)`;
-        card.style.opacity = String(reveal);
-      });
+
+      if (window.innerWidth <= 700) {
+        const total = cardElements.length;
+        const start = 0.42;
+        const end = 0.98;
+        const step = (end - start) / total;
+        cardElements.forEach((card, index) => {
+          const segStart = start + index * step;
+          const segEnd = segStart + step;
+          const fadeIn = range(progress, segStart, segStart + step * 0.4);
+          const fadeOut = index < total - 1 ? range(progress, segEnd - step * 0.4, segEnd) : 0;
+          const visible = clamp(fadeIn - fadeOut);
+          const y = (1 - fadeIn) * 36 - fadeOut * 36;
+          card.style.transform = `translate3d(-50%, ${y}px, 0)`;
+          card.style.opacity = String(visible);
+          card.style.zIndex = String(index + 1);
+        });
+      } else {
+        const fan = range(progress, 0.32, 0.56);
+        const sliceWidth = artwork.getBoundingClientRect().width / 3;
+        const cardWidth = cardElements[0].getBoundingClientRect().width;
+        const fanOffset = cardWidth + 24;
+        cardElements.forEach((card, index) => {
+          const x = (index - 1) * (sliceWidth + 17) * (1 - fan) + (index - 1) * fanOffset * fan;
+          const y = fan * 8;
+          const rotation = (index - 1) * 5 * fan;
+          card.style.transform = `translate3d(calc(-50% + ${x}px), ${y}px, 0) rotate(${rotation}deg)`;
+          card.style.opacity = String(reveal);
+          card.style.zIndex = "";
+        });
+      }
     };
 
     const requestUpdate = () => {

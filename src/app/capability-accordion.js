@@ -14,7 +14,7 @@ export default function CapabilityAccordion() {
   const [active, setActive] = useState(null);
 
   return <section className="pillar-section" aria-labelledby="capability-title">
-    <div className="pillar-heading"><span>What we do</span><h2 id="capability-title">The work behind<br/><em>every brand.</em></h2><p>Four connected areas shape how Avera develops food businesses.</p></div>
+    <div className="pillar-heading"><span>What we do</span><h2 id="capability-title">The work behind<br/><em>every brand.</em></h2><p>Four connected areas shape how Avera develops food businesses.</p><p className="pillar-hint">Tap to expand</p></div>
     <div className="pillar-accordion" onMouseLeave={() => setActive(null)}>
       {pillars.map((pillar, index) => <article className={`pillar${active === index ? " is-active" : ""}`} key={pillar.number}>
         <Image src={pillar.image} alt={pillar.alt} fill sizes="(max-width: 700px) 100vw, (max-width: 1100px) 55vw, 60vw" quality={90}/>

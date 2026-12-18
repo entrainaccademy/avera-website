@@ -16,7 +16,7 @@ export default function Journey() {
 
   useEffect(() => {
     const section = sectionRef.current;
-    if (!section || window.matchMedia("(prefers-reduced-motion: reduce), (max-width: 700px)").matches) return;
+    if (!section || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     const artwork = section.querySelector(".journey-artwork");
     const slices = [...section.querySelectorAll(".journey-slice")];
